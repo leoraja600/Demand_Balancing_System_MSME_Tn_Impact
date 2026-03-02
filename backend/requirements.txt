@@ -1,0 +1,14 @@
+fastapi
+uvicorn
+sqlalchemy
+pydantic
+websockets
+python-dotenv
+pandas
+numpy
+passlib[bcrypt]
+python-jose[cryptography]
+python-multipart
+scikit-learn
+requests
+reportlab
